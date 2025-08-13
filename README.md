@@ -1,2 +1,2 @@
 # Text-to-Speech-Analyze
-Text to Speech Analyze is a lightweight web app that converts written text into spoken words using the Web Speech API. It’s designed to help users listen to any typed content instantly with customizable voice settings.
+Text to Speech Analyze is a lightweight web application that converts written text into spoken audio using the Web Speech API. It is designed to enable users to instantly listen to any entered content, offering customizable voice settings for a personalized listening experience.
