@@ -1,46 +1,53 @@
 # Text-to-Speech-Analyze
 
-A lightweight web application that converts written text into spoken audio using the browser's **Web Speech API**.
+> A lightweight browser application that converts written text into spoken audio using the Web Speech API.
 
 ## Overview
 
-**Text-to-Speech-Analyze** lets users enter text and listen to it instantly. The project explores browser-native speech capabilities while keeping the interface simple and accessible.
+**Text-to-Speech-Analyze** provides an accessible way to turn written content into speech directly in the browser. The project demonstrates browser-native speech capabilities while keeping the user experience simple and focused.
 
 ## Features
 
-- 🔊 Convert written text to speech
-- 🎙️ Use voices available through the Web Speech API
-- ⚙️ Customize available voice settings
-- ⚡ Instant browser-based playback
-- 📱 Responsive web experience
+- Text-to-speech conversion
+- Browser-provided voice selection
+- Customizable speech settings where supported
+- Immediate browser-based playback
+- Responsive web interface
 
 ## How It Works
 
-The application uses the browser's built-in **SpeechSynthesis** capabilities, meaning speech processing can happen directly in the user's browser without requiring a separate backend service.
+The application uses the browser's **SpeechSynthesis** interface from the Web Speech API. This allows supported browsers to generate speech without requiring a dedicated backend service.
 
 ## Getting Started
 
-Clone the repository and open the project in your preferred development environment.
+Clone the repository and open the project in your preferred development environment:
 
 ```bash
 git clone https://github.com/PhilaSim/Text-to-Speech-Analyze.git
 cd Text-to-Speech-Analyze
 ```
 
-If the project uses a package manager, install its dependencies and run the configured development command.
+If dependencies or build scripts are defined by the project, install them using the configured package manager and follow the available development scripts.
 
-## Browser Support
+## Browser Compatibility
 
-Available voices and speech behavior can vary between browsers and operating systems because the application relies on the Web Speech API provided by the browser.
+Voice availability and speech behavior can vary by browser and operating system because the application relies on the browser's implementation of the Web Speech API.
+
+## Project Objectives
+
+- Explore browser-native speech technologies
+- Build an accessible utility application
+- Practice frontend interaction and state management
+- Understand the capabilities and limitations of browser speech APIs
 
 ## Contributing
 
-Suggestions, bug reports, and improvements are welcome. Open an issue or submit a pull request with details about your changes.
+Bug reports, suggestions, and improvements are welcome. Please open an issue or submit a pull request with a clear description of the proposed change.
 
 ## License
 
-No license has been specified for this repository yet.
+No license has been specified for this repository.
 
----
+## Author
 
-Built by **PhilaSim**.
+**PhilaSim**
